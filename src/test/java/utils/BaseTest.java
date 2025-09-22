@@ -9,7 +9,6 @@ import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.annotations.*;
-
 import java.io.FileInputStream;
 import java.io.IOException;
 import java.time.Duration;
@@ -43,6 +42,9 @@ public class BaseTest {
         System.setProperty(
                 "web driver.chrome.driver", properties.getProperty("webdriver.chrome.driver")
         );
+
+        String baseUrl = properties.getProperty("url");
+        String browser = properties.getProperty("browser");
 
         // Set up ChromeDriver using WebDriverManager
         WebDriverManager.chromedriver().setup();

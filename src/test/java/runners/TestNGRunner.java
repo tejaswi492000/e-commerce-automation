@@ -6,6 +6,7 @@ import io.cucumber.testng.CucumberOptions;
 @CucumberOptions(
         features = "src/test/resources/features/Ecommerce.feature",
         glue = "stepDefinitions",
+        tags = "@E2E",
         plugin = {
                 "pretty",
                 "html:target/cucumber-reports/cucumber.html",

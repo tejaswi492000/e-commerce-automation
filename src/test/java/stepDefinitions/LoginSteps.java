@@ -19,7 +19,6 @@ public class LoginSteps extends BaseTest { // Extend BaseTest
         loginPage.enterPassword(password);
         Thread.sleep(1000);
     }
-
     @And("User clicks on the login button")
     public void user_clicks_login_button() {
         loginPage.clickSubmit();

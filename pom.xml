@@ -144,5 +144,33 @@
         <maven.compiler.target>21</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
+    <profiles>
+        <!-- Dev Profile -->
+        <profile>
+            <id>dev</id>
+            <properties>
+                <env.url>https://www.saucedemo.com</env.url>
+                <browser>chrome</browser>
+            </properties>
+        </profile>
+
+        <!-- QA Profile -->
+        <profile>
+            <id>qa</id>
+            <properties>
+                <env.url>https://www.saucedemo.com</env.url>
+                <browser>firefox</browser>
+            </properties>
+        </profile>
+
+        <!-- Production Profile -->
+        <profile>
+            <id>prod</id>
+            <properties>
+                <env.url>https://www.saucedemo.com</env.url>
+                <browser>edge</browser>
+            </properties>
+        </profile>
+    </profiles>
 
 </project>
